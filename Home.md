@@ -28,9 +28,9 @@ The paper associated with this project is currently being submitted to OCEANS 20
 #### (Capabilities) 
 
 - Perception with 2 Cameras 
-- Blue Robotics Low-Light USB Camera 
-- Intel RealSense Depth Camera D435i (Stereo) 
-- Depth sensor & IMU readings 
+  - Blue Robotics Low-Light USB Camera 
+  - Intel RealSense Depth Camera D435i (Stereo) 
+    - Depth sensor & IMU readings 
 - Tethered Control, controlled by a joystick controller 
 - Tetherless Control; Waypoint Navigation 
 
