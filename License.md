@@ -20,9 +20,10 @@ The documentation for this project is released under the Creative Commons Attrib
 
 ### Project Leadership
 The Principal Investigator of this project is:
-* Dr. Malika Meghjani
-* Multi-Agent Robotics Vision and Learning Lab
-* Singapore University of Technology and Design
+* **Dr. Malika Meghjani**
+  * Title: Assistant Professor
+  * Lab: Multi-Agent Robotics Vision and Learning Lab
+  * Institution: Singapore University of Technology and Design
 
 ## Acknowledgments
 
