@@ -4,6 +4,8 @@ This is the Wiki for the MARVL-ROV project, a project by Multi-Agent Robotics Vi
 
 This Wiki is a living document which will be updated from time to time.
 
+[[/images/Slide13.png|MARVL-ROV]]
+
 ## Paper Info
 
 The paper associated with this project is currently being submitted to OCEANS 2025 Brest. If you use our work or benefit from it please consider citing us.
