@@ -4,6 +4,7 @@
 * Assembly
   * 3D Printed Parts
     * [Thruster Guards][thruster]
+    * [Laser Cut Part][laser]
 * [Licensing][license]
 * [Parts List][parts]
 
@@ -11,3 +12,4 @@
 [thruster]: https://github.com/marcelprasetyo/MARVL-ROV/wiki/Thruster-Guards
 [license]: https://github.com/marcelprasetyo/MARVL-ROV/wiki/License
 [parts]: https://github.com/marcelprasetyo/MARVL-ROV/wiki/Parts-List
+[laser]: https://github.com/marcelprasetyo/MARVL-ROV/wiki/Laser-Cut-Parts
