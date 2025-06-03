@@ -49,3 +49,16 @@ Figure B showcases the connection between the Ethernet Switch and the Jetson Ori
 ### Fathom-X Tether interface (FXTI)
 
 [[/images/Xlide25.PNG]]
+
+The original FXTI is a simple and expandable topside enclosure to interface with the BlueROV2. However, there were limitations in establishing speedy data communication between the topside computer and the FXTI via the USB connection as the FXTI utilizes an ethernet to USB converter to communicate with the topside computer. Hence, the modifications made to the original FXTI were to remove the USB converter and replace it with only ethernet cable connection to the topside computer to improve communication speed and stability.
+
+[[/images/Xlide55.PNG]]
+
+Figure A & B shows the components used in the modifications of the FXTI. The voltage regulator regulates the output voltage supplied by the LiPo battery to power the 2 Fathom-X Tether Board and the Ethernet Hub. With a stable power supply supplied by the LiPo battery instead of the USB cable, it would ensure a stable connection without irregular power issues. The Fathom-X Interface Boards are connected separately to the Water Linked Underwater GPS and the Fathom ROV Tether, streaming the data to the topside in independent Ethernet connection. The Ethernet Hub providing multiple ethernet ports enables ethernet connections to multiple topside computers for debugging.
+
+[[/images/Xlide47.PNG]]
+[[/images/Xlide40.PNG]]
+
+The green pair wires from the Fathom ROV Tether are connected to the tether input terminal of the Fathom-X Tether Interface Board, where the control commands from the topside computer is sent to the ROV and sensory data from the ROV sent back to the topside computer. The interface board is designed to provide a high-speed, long-distance Ethernet connection to an ROV, which ensures seamless communication with minimal delays.
+
+### Removable Tether Configurations 
