@@ -8,7 +8,7 @@ This Wiki is a living document which will be updated from time to time.
 
 ## Paper Info
 
-The paper associated with this project is currently being submitted to OCEANS 2025 Brest. If you use our work or benefit from it please consider citing us.
+The paper associated with this project is currently being submitted to OCEANS 2025 Brest. If you use our work or benefit from it please consider citing us. Additionally, please see the Licensing section below.
 
 - Prasetyo, M. B., Hoo, J. J., Tan, Y. X., & Meghjani, M. (2025). MARVL-ROV: Modular Adaptable Research Vehicle Loadout for the BlueROV2. OCEANS.
 
@@ -20,6 +20,10 @@ The paper associated with this project is currently being submitted to OCEANS 20
   organization={OCEANS}
 }
 ```
+
+## Licensing
+
+The source code is released under the GPL3 license, while this documentation is released under the CC BY-SA 4.0 license. Please see [License](License) for complete information.
 
 ## Basic Info 
 
