@@ -4,7 +4,7 @@ This is the Wiki for the MARVL-ROV project, a project by Multi-Agent Robotics Vi
 
 This Wiki is a living document which will be updated from time to time.
 
-[[/images/Slide13.png|MARVL-ROV]]
+[[/images/Slide13.PNG|MARVL-ROV]]
 
 ## Paper Info
 
