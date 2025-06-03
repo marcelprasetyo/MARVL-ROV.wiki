@@ -3,9 +3,9 @@
 * [Home](https://github.com/marcelprasetyo/MARVL-ROV/wiki/Home)
 * [Licensing](https://github.com/marcelprasetyo/MARVL-ROV/wiki/License)
 * [Parts List](https://github.com/marcelprasetyo/MARVL-ROV/wiki/Parts-List)
-* [Assembly](https://github.com/marcelprasetyo/MARVL-ROV/wiki/Assembly)
-  * [Fabrication](https://github.com/marcelprasetyo/MARVL-ROV/wiki/Fabrication)
-    * [3D Printed Parts](https://github.com/marcelprasetyo/MARVL-ROV/wiki/3D-Printed-Parts)
+* Assembly
+  * Fabrication
+    * 3D Printed Parts
       * [Thruster Guards](https://github.com/marcelprasetyo/MARVL-ROV/wiki/Thruster-Guards)
     * [Laser cut parts](https://github.com/marcelprasetyo/MARVL-ROV/wiki/Laser-cut-parts)
   * [Power System Assembly](https://github.com/marcelprasetyo/MARVL-ROV/wiki/Power-System-Assembly)
