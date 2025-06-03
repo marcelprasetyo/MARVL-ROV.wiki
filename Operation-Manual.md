@@ -34,7 +34,7 @@
 
   * Working with individual components
 
-![](/images/docs2_html_c5e058bdd192c28c.png)
+[[/images/docs2_html_c5e058bdd192c28c.png]]
 
     * Electronics tray allows ease of access to the Jetson Orin NX, which allows wired connection to the portable monitor for debugging 
 
@@ -49,7 +49,7 @@
 
 ## Transporting MARVL-ROV
 
-![](/images/docs2_html_ff22bf0d5b60e6ee.png)
+[[/images/docs2_html_ff22bf0d5b60e6ee.png]]
 
   * The flexibility of the removable tether that allows for the MARVL-ROV to separate from the Fathom Tether Spool enables the ease of transportation without having to pay attention to the concern of the entanglement of the connected tether or the physical hazards such as tripping.
 
@@ -65,7 +65,7 @@
 
 ## Preparing for Deployment
 
-![](/images/docs2_html_922fc10fd0c8c8d5.png)
+[[/images/docs2_html_922fc10fd0c8c8d5.png]]
 
   * Before deployment, ensure the ballast is in correct configuration; all data is offloaded from the previous trials, so you have sufficient room for new data, and the batteries are charged.  
 Begin charging the batteries to full capacity the day before deployment.  
@@ -100,31 +100,31 @@ what the robot will need and what you, as the user, will need.
 
     * Buoyancy Foam Configurations in SUTD Pool / One 15 Marina, Sentosa 
 
-![](/images/docs2_html_16a13448961dd5cd.png)
+[[/images/docs2_html_16a13448961dd5cd.png]]
 
     * Chlorinated water Configurations vs Saltwater Configurations
 
-![](/images/docs2_html_2f358d4674fd2a87.png)  
+[[/images/docs2_html_2f358d4674fd2a87.png]]  
   
   
 
   * Pre-deployment Procedure
 
-![](/images/docs2_html_f86afb4537b220bd.png)
+[[/images/docs2_html_f86afb4537b220bd.png]]
 
     * Attach batteries to the XT90 parallel connectors in the 3-inch enclosure, in both control and vision/AI modules. 
 
     * Check internal connections. Boot and test connectivity and systems for the control and vision/AI module at this point.
 
-![](/images/docs2_html_244b80e75242a447.png)
+[[/images/docs2_html_244b80e75242a447.png]]
 
     * Check the end cap O-ring seals. Re-grease if necessary. 
 
-![](/images/docs2_html_26ff51e5b710f75d.png)
+[[/images/docs2_html_26ff51e5b710f75d.png]]
 
     * Slide the modules/tray into the enclosures, adding a desiccant packet beneath each module in the enclosures. 
 
-![](/images/docs2_html_ef2cfb47217da386.png) ![](/images/docs2_html_a942c6af0544651f.png)
+[[/images/docs2_html_ef2cfb47217da386.png]] [[/images/docs2_html_a942c6af0544651f.png]]
 
     * Attach and tighten all penetrators and pressure relief valves. If using tether, ensure tether penetrator is connected to the WetLink Cable Splice Kit securely. 
 
@@ -133,7 +133,7 @@ what the robot will need and what you, as the user, will need.
 
     * Use the vacuum pump to check for any leaks in the enclosures. Keep removing air until you achieve an internal pressure of 15mmHg and wait for 10mins. If it drops by a maximum of 1mmHg, it shows that the enclosures have minimal leak issues and are ready for deployment. 
 
-![](/images/docs2_html_bf99049daa97344c.png)
+[[/images/docs2_html_bf99049daa97344c.png]]
 
     * Deploy the ROV into the water and check for any streams of bubbles surfacing for potential leakage.
 
@@ -147,7 +147,7 @@ what the robot will need and what you, as the user, will need.
 
   * Notes for Tethered Operation
 
-![](/images/docs2_html_8b8736d97b4a2fc2.png)
+[[/images/docs2_html_8b8736d97b4a2fc2.png]]
 
     * Connect the tether to the robot.  
 Spool out the tether, giving the robot enough tether to move around freely,
@@ -178,7 +178,7 @@ careful to keep an eye on it.
 
   * Notes for Tetherless Operation
 
-![](/images/docs2_html_b3f456593cb608d9.png)
+[[/images/docs2_html_b3f456593cb608d9.png]]
 
     * Make sure an operator is with the robot at all times, preferably a diver that could dive underwater alongside the robot.  
 If operating in a lake, river, or ocean, it is easiest to have a handful of
@@ -188,7 +188,7 @@ personnel in the water to monitor the robot.
 
   * Drowning the Robot and Starting Operations
 
-![](/images/docs2_html_f789d559a87ed83c.png)
+[[/images/docs2_html_f789d559a87ed83c.png]]
 
     * Place the ROV in the water and submerge it.   
 Carefully brush away any air bubbles that come with placing the robot in the
@@ -204,7 +204,7 @@ Proceed with your tests and experiments.
 
 ## Post Deployment Operations
 
-![](/images/docs2_html_bfbba5124046dd7e.png) ![](/images/docs2_html_77f0094fb95eb474.png)
+[[/images/docs2_html_bfbba5124046dd7e.png]] [[/images/docs2_html_77f0094fb95eb474.png]]
 
   * Once finished with your trial, rinse the robot thoroughly with fresh, unchlorinated water.  
 Dry the robot off with a towel and perform a visual leakage check through the
@@ -219,6 +219,6 @@ Remove the desiccant and save for another trial if it is still blueish in
 color. If it turns pinkish purple, stockpile to microwave them to remove its
 humidity.
 
-![](/images/docs2_html_23be4b766dd71b05.png) ![](/images/docs2_html_6e15a46dec707c4a.png)
+[[/images/docs2_html_23be4b766dd71b05.png]] [[/images/docs2_html_6e15a46dec707c4a.png]]
 
   * It is also recommended to disassemble the thrusters to check their internal conditions for any signs of corrosion and perform basic cleaning on the surface once every 3 to 6 months. Rotate the propeller with your finger and the brushless motor should rotate smoothly with minimal resistance to show there are no foreign particles obstructing the rotation.

@@ -4,7 +4,7 @@
 
 ### Blue Robotics Low-Light USB Camera
 
-![](/images/docs2_html_e9338da33564526d.png)
+[[/images/docs2_html_e9338da33564526d.png]]
 
 The camera provides high quality monocular vision that is excellent in low-
 light conditions underwater. It also has an onboard H.264 compression chip so
@@ -14,7 +14,7 @@ the camera can tilt vertically to obtain a wider vision.
 
 ### Bar30 High-Resolution 300m Depth/Pressure Sensor
 
-![](/images/docs2_html_c7a65a409f2e6dfa.png)
+[[/images/docs2_html_c7a65a409f2e6dfa.png]]
 
 This pressure sensor can measure up to 30 Bar (300m water depth) with a depth
 resolution of 2mm. It includes a temperature sensor accurate to +/- 4 degree
@@ -24,12 +24,12 @@ port.
 
 ## In-Use Sensors (Additional)
 
-![](/images/docs2_html_74626aed7f764f49.png) Comparison between CAD Model and Physical
+[[/images/docs2_html_74626aed7f764f49.png]] Comparison between CAD Model and Physical
 Prototype
 
 ### Doppler Velocity Logger (DVL)
 
-![](/images/docs2_html_65c156a5cb3c53d.png)
+[[/images/docs2_html_65c156a5cb3c53d.png]]
 
 Blue Robotics has an installation guide on how to mount the DVL onto the
 payload skid in the following link:
@@ -52,7 +52,7 @@ is still required, in addition to the DVL.
 
 ### Water Linked Underwater GPS
 
-![](/images/docs2_html_4a016295f1549e66.png) The Water Linked positioning uses a
+[[/images/docs2_html_4a016295f1549e66.png]] The Water Linked positioning uses a
 method called Short Baseline (SBL) acoustic positioning. The ROV has a locator
 beacon (i.e., Locator A1) that sends out an acoustic pulse. Near the surface,
 there are 4 receiver hydrophones lowered into the water, which listen for the
@@ -63,7 +63,7 @@ the position obtained by a GPS receiver.
 
 ### Ping360 Scanning Imaging Sonar
 
-![](/images/docs2_html_b39f878ae3bc0f79.png)
+[[/images/docs2_html_b39f878ae3bc0f79.png]]
 
 Installation guide for the roof rack and the possible mounting spots of the
 Ping360 Scanning Imaging Sonar on the roof rack can be found in the following
@@ -82,7 +82,7 @@ sonar’s surroundings with a maximum range of 50 meters.
 
 ### Cerulean Omniscan 450 Side Scan Sonar
 
-![](/images/docs2_html_76f82ac3dab8f983.png)
+[[/images/docs2_html_76f82ac3dab8f983.png]]
 
 The side scan sonar allows the users to quickly collect imagery of the
 seafloor to map large areas. The side scan transducers have a narrow, tall
@@ -105,7 +105,7 @@ the BlueBoat penetrator.
 
 ### Intel RealSense Depth Camera D435i
 
-![](/images/docs2_html_39dba127c9446ead.png) ![](/images/docs2_html_17f411c8c3ca6e26.png)
+[[/images/docs2_html_39dba127c9446ead.png]] [[/images/docs2_html_17f411c8c3ca6e26.png]]
 Given the limitation of the Blue Robotics Low-Light USB Camera onboard the
 ROV, which is monocular in nature, there is a need to source a depth camera
 which could provide a depth estimate of detected objects of interest.

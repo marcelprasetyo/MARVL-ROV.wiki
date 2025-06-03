@@ -2,7 +2,7 @@
 
 ## Laser cut the acrylic plates for the Vision/AI module assembly
 
-![](/images/docs2_html_9d7688100cfaa7ba.png) ![](/images/docs2_html_25f04aed6dbc156e.png)
+[[/images/docs2_html_9d7688100cfaa7ba.png]] [[/images/docs2_html_25f04aed6dbc156e.png]]
 
 The electronic tray mount consists of 2 round plates and a base mounting
 plate, fabricated using laser cutting process on a piece of 3mm thick acrylic
@@ -25,8 +25,8 @@ controls.
 ## Laser cut the acrylic mounting plate for the Side Scan Sonar to Payload
 Skid
 
-![](/images/docs2_html_1902a88613546df.png) ![](/images/docs2_html_7bf971bd3aafd3db.png)
-![](/images/docs2_html_ddb53db5a2d3cdaf.png)
+[[/images/docs2_html_1902a88613546df.png]] [[/images/docs2_html_7bf971bd3aafd3db.png]]
+[[/images/docs2_html_ddb53db5a2d3cdaf.png]]
 
 The design of the payload skid from Blue Robotics does not account for the
 mounting of the Cerulean Omniscan 450 Side Scan Sonars to the ROV as they were

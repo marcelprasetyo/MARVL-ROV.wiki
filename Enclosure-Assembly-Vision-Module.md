@@ -2,7 +2,7 @@
 
 ## Additional Enclosures
 
-![](/images/docs2_html_b0bc812887a518b9.png) The main consideration when choosing the
+[[/images/docs2_html_b0bc812887a518b9.png]] The main consideration when choosing the
 enclosure sizes and their configurations would be the hardware size constraint
 for electronics. Through CAD modeling and having the dimensions of the
 electronics sketched in the software, the right configuration of enclosures
@@ -30,7 +30,7 @@ configuration shown in Figure C.
   
   
 
-![](/images/docs2_html_440a756ea34daffa.png) ![](/images/docs2_html_1306cd1e1b312ec8.png)
+[[/images/docs2_html_440a756ea34daffa.png]] [[/images/docs2_html_1306cd1e1b312ec8.png]]
 There is a need for a method to dynamically adjust the ROV’s buoyancy level to
 neutrally leveled, due to the weight distribution of the components on the ROV
 and the densities of the water in the open water test sites, be it saltwater

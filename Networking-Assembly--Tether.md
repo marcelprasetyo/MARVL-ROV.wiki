@@ -1,6 +1,6 @@
 # Networking Assembly & Tether
 
-![](/images/docs2_html_edc21b4683393c6e.png) The communication architecture layout
+[[/images/docs2_html_edc21b4683393c6e.png]] The communication architecture layout
 provides an insight of how the sensor suite (i.e., Cerulean Omniscan 450 Side
 Scan Sonar, Water Linked Underwater GPS, Doppler Velocity Log, Low-Light HD
 USB Camera) interfaces with the computers for data processing. The Ethernet
@@ -21,7 +21,7 @@ explored and developed within our system.
 
 ## Overall Layout
 
-![](/images/docs2_html_f1d31b4270983ef3.png) The layout shows how the vision/AI module
+[[/images/docs2_html_f1d31b4270983ef3.png]] The layout shows how the vision/AI module
 and the control module interact with each other via the inter-enclosure
 communication cable within the ROV.
 
@@ -45,14 +45,14 @@ autonomy without communication with the topside computer.
 
 ### Cable between Enclosures
 
-![](/images/docs2_html_863356b0a0f89318.png) There are 2 Fathom ROV Tether (yellow
+[[/images/docs2_html_863356b0a0f89318.png]] There are 2 Fathom ROV Tether (yellow
 cable): the cable that connects the control module and the vision/AI module
 transmits data bidirectionally between the modules; the other cable relays the
 communication between the topside computer and the ROV.
 
 ### In-tube Connector (RPi 4)
 
-![](/images/docs2_html_5ab04f139f53735c.png) Figure A shows the connection point where
+[[/images/docs2_html_5ab04f139f53735c.png]] Figure A shows the connection point where
 the Fathom ROV Tether cable used for inter-enclosure data communication
 between the RPi 4 at the control module found at the BlueROV2 Heavy layer and
 the Orin NX at the vision/AI module found at the payload skid layer.
@@ -63,9 +63,9 @@ the RPi 4 and the Orin NX via the Fathom ROV Tether-JST cable.
 
 ### In-tube Connector (Jetson Orin NX)
 
-![](/images/docs2_html_e884616679d278af.png)
+[[/images/docs2_html_e884616679d278af.png]]
 
-![](/images/docs2_html_c7583bd053ffdf1f.png) ![](/images/docs2_html_54555e011a2a824c.png)
+[[/images/docs2_html_c7583bd053ffdf1f.png]] [[/images/docs2_html_54555e011a2a824c.png]]
 
 Figure A shows the crossover cable wiring between the Ethernet and JST
 connection. The Ethernet connector (RJ45) has 8 different wires with different
@@ -85,7 +85,7 @@ Ethernet Switch.
 
 ### Fathom-X Tether interface (FXTI)
 
-![](/images/docs2_html_73536ab3e6d2fcd5.png)
+[[/images/docs2_html_73536ab3e6d2fcd5.png]]
 
 The original FXTI is a simple and expandable topside enclosure to interface
 with the BlueROV2. However, there were limitations in establishing speedy data
@@ -98,7 +98,7 @@ the topside computer to improve communication speed and stability.
   
   
 
-![](/images/docs2_html_d5f015921ce6eaaf.png) Figure A & B shows the components used in
+[[/images/docs2_html_d5f015921ce6eaaf.png]] Figure A & B shows the components used in
 the modifications of the FXTI. The voltage regulator regulates the output
 voltage supplied by the LiPo battery to power the 2 Fathom-X Tether Board and
 the Ethernet Hub. With a stable power supply supplied by the LiPo battery
@@ -109,7 +109,7 @@ data to the topside in independent Ethernet connection. The Ethernet Hub
 providing multiple ethernet ports enables ethernet connections to multiple
 topside computers for debugging.
 
-![](/images/docs2_html_b56488d1110e21af.png) ![](/images/docs2_html_a487f79c7ec78234.png) The
+[[/images/docs2_html_b56488d1110e21af.png]] [[/images/docs2_html_a487f79c7ec78234.png]] The
 green pair wires from the Fathom ROV Tether are connected to the tether input
 terminal of the Fathom-X Tether Interface Board, where the control commands
 from the topside computer is sent to the ROV and sensory data from the ROV
@@ -119,9 +119,9 @@ seamless communication with minimal delays.
 
 ### Removable Tether Configurations
 
-![](/images/docs2_html_35543473c44eeeb0.png)
+[[/images/docs2_html_35543473c44eeeb0.png]]
 
-![](/images/docs2_html_d3834de6bd92532.png)
+[[/images/docs2_html_d3834de6bd92532.png]]
 
 Transitioning towards tetherless controls, the fathom tether is spliced to
 make it removable for both autonomous and tethered control applications. The
