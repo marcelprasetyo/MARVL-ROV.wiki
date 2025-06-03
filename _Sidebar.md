@@ -4,7 +4,7 @@
 * Assembly
   * 3D Printed Parts
     * [Thruster Guards][thruster]
-    * [Laser Cut Part][laser]
+    * [Laser Cut Parts][laser]
 * [Licensing][license]
 * [Parts List][parts]
 
